@@ -1,0 +1,77 @@
+body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(135deg,#667eea 0%,#764ba2 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family:'poppins', sans-serif;
+}
+
+.profile-card {
+    background: linear-gradient(135deg,#667eea 0%,#764ba2 100%);
+    max-width: 400px;
+    padding: 40px;
+    border-radius: 20px;
+    border: 2px solid #81c784;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(129, 199, 132, 0.3);
+    transition: transform 0.3s ease;
+
+}
+.profile-card:hover{
+    transform: translate(-10px);
+}
+.name{
+    margin: 10px 0 5px;
+    color: #2d3436;
+}
+.title{
+    color: #2a6e31;
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+.bio-section p{
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: #b9ee62;
+}
+.social-links{
+    margin: 25px 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.social-links a {
+    font-size: 30px;
+    color: #7db5a9;
+    margin: 0 15px;
+    display: inline-block;
+}
+.social-links a:hover {
+    color: #271b85;
+    transform: scale(1.2);
+}
+.quote-box{
+    border-top: 1px solid #762b2b;
+    padding-top: 15px;
+    font-style: italic;
+    font-size: 0.85rem;
+    color: #b2bec3;
+}
+#task-button{
+    background: linear-gradient(135deg,#667eea 0%,#764ba2 100%);
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 20px;
+
+}
+.image img{
+    height: 200px;
+    width: 150px;
+    border-radius: 1000px;
+    object-fit: cover;
+}
